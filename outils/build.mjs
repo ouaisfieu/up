@@ -181,7 +181,7 @@ ${corps}
   writeFileSync(fichier, typographie(html.replaceAll('"@/', `"${racine}`)));
   if (index) pagesEcrites.push({ chemin, titre, description, texte: nu(typographie(corps)) });
 }
-const bandeau = (titre, chapo, avant = '', apres = '') => `<div class="bandeau"><div>${avant}<h1>${esc(titre)}</h1>${chapo ? `<p class="chapo">${enLigne(chapo)}</p>` : ''}${apres}</div></div>`;
+const bandeau = (titre, chapo, avant = '', apres = '') => `<div class="bandeau"><div>${avant}<h1>${esc(titre).replace(/[^\s>]+-[^\s<]+/g, '<span class="uni">$&</span>')}</h1>${chapo ? `<p class="chapo">${enLigne(chapo)}</p>` : ''}${apres}</div></div>`;
 
 // ---------- Graphiques ----------
 
@@ -191,12 +191,13 @@ const pct = (v) => `${v} %`;
 
 const BLOCS = {
   succes: () => figure('**Part des grandes campagnes qui atteignent leur but**', barres([['Non violentes, années 1990', 65], ['Non violentes, depuis 2010', 34], ['Violentes, depuis 2010', 8, true]], 100, pct), 'Campagnes visant à renverser un régime ou à libérer un territoire. La source écrit « jusqu’à 65 % » et « moins de 34 % ». [Chenoweth, Journal of Democracy, 2020](https://www.journalofdemocracy.org/articles/the-future-of-nonviolent-resistance-2/).'),
+  greves: () => figure('**Jours de grève par an pour 1 000 salariés, moyenne 2014-2023**', barres([['Belgique', 107], ['France, privé seulement', 102, true], ['Allemagne', 21], ['Pays-Bas', 21]], 120), 'Barre claire : le chiffre français ne compte pas le secteur public, il sous-estime donc le total. [Institut WSI, 2025](https://www.wsi.de/data/pm_wsi_2025_09_11.pdf).'),
   coupures: () => figure('**Coupures volontaires d’Internet dans le monde**', barres([['2023', 289], ['2024', 304], ['2025', 313]], 350), '[Access Now, rapports annuels](https://www.accessnow.org/internet-shutdowns-2025/). En 2025, 64 de ces coupures, dans 19 pays, étaient liées à des manifestations.'),
   apres: () => {
     const l = Object.entries(APRES).map(([k, nom]) => [nom, cas.filter((c) => c.issue === 'tombe' && c.apres === k)]).filter(([, x]) => x.length);
     return figure('**Le pouvoir est tombé. Et après ?**', `<dl class="rangs">${l.map(([nom, x]) => `<div><dt><b>${x.length}</b> ${nom}</dt><dd>${x.map(placard).join('')}</dd></div>`).join('')}</dl>`, 'Classement établi par nos soins, à partir de la [base de cas](cas/index.html). Chaque pancarte mène à une fiche.');
   },
-  corrections: () => `<div class="defile" tabindex="0" role="region" aria-label="Tableau des corrections"><table class="corrections"><thead><tr><th scope="col">Sujet</th><th scope="col">Ce que disaient les synthèses</th><th scope="col">Ce que nous publions</th></tr></thead><tbody>${corrections.map(([s, a, p, id]) => `<tr><th scope="row">${id ? `<a href="@/cas/${id}.html">${esc(s)}</a>` : esc(s)}</th><td data-l="Avant">${esc(a)}</td><td data-l="Publié">${esc(p)}</td></tr>`).join('')}</tbody></table></div>`,
+  corrections: () => `<div class="defile" tabindex="0" role="region" aria-label="Tableau des corrections"><table class="corrections"><thead><tr><th scope="col">Sujet</th><th scope="col">Ce qui était écrit</th><th scope="col">Ce que nous publions</th></tr></thead><tbody>${corrections.map(([s, a, p, id]) => `<tr><th scope="row">${id ? `<a href="@/cas/${id}.html">${esc(s)}</a>` : esc(s)}</th><td data-l="Avant">${esc(a)}</td><td data-l="Publié">${esc(p)}</td></tr>`).join('')}</tbody></table></div>`,
   volume: () => figure('**Mouvements de protestation recensés dans 101 pays**', barres([['2006-2010', 576], ['2011-2015', 1081], ['2016-2020', 1152]], 1300), 'Comptage à partir de la presse en plusieurs langues. Une partie de la hausse peut venir d’une meilleure couverture. [Ortiz, Burke, Berrada et Saenz Cortés, World Protests](https://ny.fes.de/fileadmin/user_upload/Executive_Summary-World_Protests_EN.pdf).'),
   regions: () => figure('**Où ? Les mêmes 2 809 mouvements, par région**', barres([['Europe et Asie centrale', 806], ['Amérique latine et Caraïbes', 427], ['Asie de l’Est et Pacifique', 378], ['Afrique subsaharienne', 369], ['Amérique du Nord', 281], ['Plusieurs régions à la fois', 239], ['Moyen-Orient et Afrique du Nord', 208], ['Asie du Sud', 101]], 900), 'Tableau repris de la synthèse « Anatomie », d’après la même étude. Les pays pauvres et peu couverts par la presse y sont sous-représentés.'),
   regimes: () => figure('**Où vit la population mondiale en 2025 ?**', barres([['Autocratie fermée', 28], ['Autocratie avec élections', 46], ['Démocratie électorale', 19, true], ['Démocratie libérale', 7, true]], 60, pct), 'Barres pleines : autocraties, 74 % au total. Barres claires : démocraties. [V-Dem, Democracy Report 2026](https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf).'),
@@ -322,7 +323,7 @@ CHAPITRES.forEach((c, i) => {
 <nav class="large voisins" aria-label="Chapitres voisins">${i ? `<a rel="prev" href="@/comprendre/${CHAPITRES[i - 1].id}.html"><small>Chapitre précédent</small>${CHAPITRES[i - 1].titre}</a>` : '<span></span>'}${ap ? `<a rel="next" href="@/comprendre/${ap.id}.html"><small>Chapitre suivant</small>${ap.titre}</a>` : `<a rel="next" href="@/idees-recues.html"><small>Pour continuer</small>Les idées reçues</a>`}</nav>`
   });
 });
-for (const [nom, chemin, classe] of [['france-belgique', 'france-belgique.html', ''], ['guide', 'guide.html', 'imprimable'], ['sources', 'sources.html', '']]) {
+for (const [nom, chemin, classe] of [['france-belgique', 'france-belgique.html', ''], ['belges-sages', 'belges-sages.html', ''], ['guide', 'guide.html', 'imprimable'], ['sources', 'sources.html', '']]) {
   const p = page(nom);
   ecrire(chemin, { titre: p.titre, description: p.chapo, classe, corps: `${bandeau(p.titre, p.chapo, '', nom === 'guide' ? '<p><button class="bouton imprimer" type="button" hidden>Imprimer le guide</button></p>' : '')}<article class="large texte">${p.html}</article>` });
 }

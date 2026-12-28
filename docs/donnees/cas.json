@@ -801,7 +801,7 @@
    "apres": "Trop tôt pour le dire",
    "declencheur": "Réformes des pensions, du chômage et de l’indexation des salaires",
    "forme": "Grèves et manifestations nationales, puis lycéens et étudiants francophones",
-   "bilan": "Aucun mort. 195 arrestations à Bruxelles et à Liège le 17 octobre 2026.",
+   "bilan": "Aucun mort. Une quinzaine de policiers blessés le 14 octobre 2025, et une douzaine de manifestants gravement blessés selon la Ligue des droits humains.",
    "morts_min": 0,
    "morts_max": 0,
    "bilan_dispute": false,
@@ -810,6 +810,9 @@
    "longitude": 4.35,
    "url": "https://ouaisfieu.github.io/up/cas/belgique-2025.html",
    "sources": [
+    "https://www.lalibre.be/belgique/2026/12/22/larizona-a-declenche-une-contestation-sociale-inedite-par-son-ampleur-et-sa-duree-mais-les-resultats-des-actions-syndicales-sont-limites-VBZRU6SB6VEKFO4OHDWDSGDWZI/",
+    "https://www.rtbf.be/article/chute-du-gouvernement-federal-patronat-syndicats-et-societe-civile-reagissent-11829281",
+    "https://bx1.be/categories/news/plus-de-60-interpellations-ce-14-octobre-des-manifestants-denoncent-des-violences-policieres-jai-du-soigner-des-plaies-ouvertes/",
     "https://www.lalibre.be/belgique/societe/2026/03/12/manifestation-nationale-du-12-mars-des-milliers-de-manifestants-affluent-sur-la-petite-ceinture-HRSE4LAJJRECFGXUI3IZPJ3FC4/",
     "https://www.rtbf.be/article/bilan-policier-de-la-manifestation-de-ce-samedi-a-liege-45-arrestations-dont-12-de-mineurs-11802036",
     "https://www.rtbf.be/article/direct-manifestation-nationale-du-23-novembre-retour-au-calme-pres-de-la-gare-du-midi-apres-des-affrontements-avec-les-forces-de-l-ordre-11819601"

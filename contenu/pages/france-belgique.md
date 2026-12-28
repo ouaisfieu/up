@@ -34,9 +34,9 @@ La Belgique a ses propres soulèvements, et ils sont peu connus hors du pays.
 - **[1886](cas/belgique-1886.html).** Une commémoration de la Commune à Liège tourne à l'insurrection ouvrière. L'armée tire à Roux. Les premières lois sociales viennent ensuite.
 - **[1950](cas/belgique-1950.html).** La Wallonie refuse le retour de Léopold III. Quatre hommes sont tués à Grâce-Berleur. Le roi cède ses pouvoirs à son fils.
 - **[Hiver 1960-1961](cas/belgique-1960.html).** Cinq semaines de grève contre la « loi unique ». L'austérité passe quand même, mais la revendication fédéraliste en sort renforcée.
-- **[Depuis 2025](cas/belgique-2025.html).** Le gouvernement De Wever affronte une série de grèves et de cortèges nationaux. 80 000 personnes selon la police le 12 mars 2026, et nous n’avons trouvé aucun recul majeur du gouvernement à ce jour.
+- **[Depuis 2025](cas/belgique-2025.html).** Le gouvernement De Wever affronte une série de grèves et de cortèges nationaux. 80 000 personnes défilent selon la police le 12 mars 2026. Il ne cède que sur des points limités, puis tombe en décembre sur un désaccord budgétaire entre ses partis.
 
-La différence avec la France tient aux syndicats. En Belgique, ils organisent la colère, la datent et la négocient. Cela donne des cortèges massifs, réguliers et le plus souvent calmes. Cela donne aussi un gouvernement qui sait à quoi s'attendre.
+La différence avec la France tient aux syndicats. En Belgique, ils organisent la colère, la datent et la négocient. Cela donne des cortèges massifs, réguliers et le plus souvent calmes. Cela donne aussi un gouvernement qui sait à quoi s'attendre. Nous avons consacré une page à cette question : [Les Belges manifestent-ils sagement ?](belges-sages.html)
 
 Le 17 octobre 2026 sort de ce cadre. Des lycéens et des étudiants manifestent à Bruxelles et à Liège contre les économies dans l'enseignement. La police procède à 195 arrestations, dont au moins 12 mineurs. Le malaise dépasse l'école : selon l'enquête nationale de la RTBF, citée par l'Iweps, 24 % des Wallons se disent satisfaits du fonctionnement de la démocratie en Belgique.
 

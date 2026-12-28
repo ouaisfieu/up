@@ -30,6 +30,9 @@ export default [
   { id: 'chef', idee: 'Un mouvement sans chef ne peut pas gagner.', verdict: 'faux',
     texte: `Il peut gagner la rue, c'est fréquent, et parfois les urnes : la Liste étudiante serbe est issue d'assemblées sans dirigeant. Il lui faut en revanche une façon claire de décider.`,
     src: ['Élections serbes de 2026', 'https://en.wikipedia.org/wiki/2026_Serbian_parliamentary_election'] },
+  { id: 'belges', idee: 'Les Belges sont trop sages pour se révolter.', verdict: 'faux',
+    texte: `Ils ont battu leur record de grève en 2025 et fait plier un roi en [1950](cas/belgique-1950.html). Leurs cortèges sont souvent calmes parce que des syndicats puissants les encadrent et que la police négocie. [Notre page sur le sujet](belges-sages.html) montre aussi les limites de ce calme.`,
+    src: ['Record de grèves en 2025, La Libre', 'https://www.lalibre.be/belgique/societe/2026/09/02/record-du-nombre-de-jours-de-greves-pulverise-en-2025-un-chiffre-veritablement-excepionnel-au-regard-de-lhistoire-AXKEBGKNKNAYHN4TPICOHJS7DA/'] },
   { id: 'chute', idee: 'Quand le dictateur part, c’est gagné.', verdict: 'faux',
     texte: `Dans notre base, {{n:tombe}} pouvoirs sont tombés, et une relève élue a gouverné ensuite dans {{n:nouveau}} cas seulement. Ailleurs, une armée, un ancien parti ou une guerre a pris la suite.`,
     src: ['Voir le chapitre « Renverser, et après ? »', 'comprendre/apres.html'] }
