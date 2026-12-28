@@ -11,5 +11,7 @@ export default [
   ['France, dégâts du 17 octobre', 'Environ un milliard d’euros', 'Environ 207 millions, selon l’estimation des assureurs fin novembre.', 'france-2026'],
   ['Gilets jaunes', '25 800 civils blessés', 'Chiffre sans source primaire. Nous ne le reprenons pas.', 'gilets-jaunes-2018'],
   ['Chili', '80 % des votants pour changer de constitution', '78,28 %.', 'chili-2019'],
-  ['Albanie', 'Mouvement né fin mai 2026, plus de 300 blessés', 'Premières manifestations en février. Les 300 blessés sont ceux de la seule journée du 24 octobre, le total dépasse 1 000.', 'albanie-2026']
+  ['Albanie', 'Mouvement né fin mai 2026, plus de 300 blessés', 'Premières manifestations en février. Les 300 blessés sont ceux de la seule journée du 24 octobre, le total dépasse 1 000.', 'albanie-2026'],
+  ['Belgique, gouvernement De Wever', 'Notre première version ne disait pas qu’il avait démissionné', 'Il a démissionné le 12 décembre 2026, faute d’accord sur le budget. Fiche corrigée le jour de la mise en ligne.', 'belgique-2025'],
+  ['Belgique, 1945-1971', 'Une population « huit fois plus petite » que celle de la France', 'Environ cinq fois plus petite. L’erreur vient de l’article cité.', null]
 ];
